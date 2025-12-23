@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<section class="product-detail-card-section" id="productDetailCard">
+</section>
+
+<body>
+    <script>
+        let productDetail = document.getElementById("productDetailCard")
+        let id = new URLSearchParams(window.location.search).get("id")
+
+        fetch("file.json")
+            .then(function (response) { return response.json() })
+            .then(function (data) {
+                let output = ""
+                let product = data.find(function (p) { return p.id === id })
+
+                if (product) {
+                    output += `
+    <div class="container">
+        <button class="close-btn" onclick="closeProductDetail()">×</button>
+
+        <div class="product-detail-layout">
+
+            <div class="product-image-area">
+                <img src="${product.image || ''}" alt="${product.name}">
+            </div>
+
+            <div class="product-info-area">
+                <h1 id="detail-name">Remote Control Drift Car</h1>
+                
+                <p class="category-tag">Category: <span id="detail-category">Remote Control</span></p>
+
+                <div class="price-section">
+                    <span class="current-price" id="detail-price">₹1999.00</span>
+                    <span class="status" id="detail-status">NEW ARRIVAL</span>
+                </div>
+                
+                <hr>
+
+                <h2>Product Overview</h2>
+                <p id="detail-long-description">
+                    Experience the ultimate thrill of racing with our state-of-the-art Remote Control Drift Car. Engineered for precision and speed, this car features a powerful motor and specialized tires that allow it to perform spectacular sideways drifts with ease, mimicking professional racing maneuvers. It comes equipped with a long-lasting, rechargeable high-capacity battery, ensuring extended playtime and minimal waiting. The 2.4 GHz remote control provides excellent range and control without interference. Constructed from durable, high-quality ABS plastic, it is designed to withstand crashes and high-impact play. Perfect for both beginner enthusiasts learning control and experienced hobbyists seeking competitive speed. Recommended for ages 6 and up.
+                </p>
+
+                <ul class="key-features">
+                    <li>**Material:** High-quality ABS Plastic</li>
+                    <li>**Battery:** Rechargeable Li-ion (Included)</li>
+                    <li>**Control Frequency:** 2.4 GHz (Anti-Interference)</li>
+                    <li>**Recommended Age:** 6+ Years</li>
+                </ul>
+
+                <div class="action-buttons">
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                    <button class="buy-now-btn">Buy Now</button>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+                `;
+                } else {
+                    output = "<div class='not-found'><h2>Product not found.</h2></div>"
+                }
+                productDetail.innerHTML = output
+            })
+    </script>
+</body>
+
+</html>

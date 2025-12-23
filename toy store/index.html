@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOY PLANET</title>
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- JQUERY -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+
+  <nav class="navbar navbar-expand-lg  sticky-top navbar-light bg-light">
+  <div class="container-fluid navbarflex">
+    <div class="logo-box navbar-brand">
+      <img src="pics/Minimalist Red Yellow and Purple Toy Store Logo (1).png" class="logo" alt="">
+      <h2 class="brand bitcount-grid-double-logo" style="margin: auto 0px;">TOY PLANET</h2>
+    </div>
+    <button class="navbar-toggler" type="a" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse d-flex navbar-collapse" id="navbarSupportedContent">
+      
+        <a class="btn-grad" href="index.html">Home</a>
+        <a class="btn-grad" href="category.html">Product</a>
+        <a class="btn-grad" href="contact.html">Contact</a>
+
+    </div>
+  </div>
+</nav>
+
+  <header class="main-header bg_black">
+    
+
+    <nav class="nav-links">
+      
+    </nav>
+    <!-- <div class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+       <label class="form-check-label" for="switchCheckDefault">Default switch checkbox input</label> 
+    </div> -->
+    
+  </header>
+
+<!-- ================= HERO CAROUSEL ================= -->
+<section class="hero-carousel">
+  <main class="carousel-main">
+    <ul class="slider">
+      <li class="item" style="background-image: url('carousel/soft toys.png')">
+        <div class="content">
+          <h1 class="title"  style="font-weight:bold; color: #000;">Soft Toys</h1>
+          <p class="description" style="font-weight:bold; color: #000;">Soft toys are soft, cuddly plush items made for comfort, play, and gifting.
+          They are safe, cozy, and loved by all ages. 🧸</p>
+          <button class="homeBtn" href="#">Read More</button>
+        </div>
+      </li>
+
+      <li class="item" style="background-image: url('carousel/Vehicle Toys.png')">
+        <div class="content">
+          <h1 class="title" style="font-weight:bold; color: #000;">Vehicle toys</h1>
+          <p class="description" style="font-weight:bold; color: #000;">Vehicle toys are toy cars, bikes, trucks, and planes designed for fun and imaginative play. They help develop creativity and motor skills. 🚗</p>
+          <button href="#">Read More</button>
+        </div>
+      </li>
+
+      <li class="item" style="background-image: url('carousel/building.png')">
+        <div class="content">
+          <h2 class="title" style="font-weight:bold; color: #000;">Building & Creative Toys</h2>
+          <p class="description" style="font-weight:bold; color: #000;">Building & Creative Toys help kids build, design, and imagine using blocks, bricks, and craft sets. They boost creativity and problem-solving skills. 🧩</p>
+          <button href="#">Read More</button>
+        </div>
+      </li>
+
+      
+      <li class="item" style="background-image: url('carousel/action.png')">
+        <div class="content">
+          <h2 class="title" style="font-weight:bold; color: #000;">Action & Adventure</h2>
+          <p class="description" style="font-weight:bold; color: #000;">Action & Adventure Toys inspire kids to explore, imagine, and embark on thrilling quests. They promote physical activity and storytelling. 🏴‍☠️</p>
+          <button href="#">Read More</button>
+        </div>
+      </li>
+      <li class="item" style="background-image: url('carousel/Dolls\ &\ Play\ Sets.png')">
+        <div class="content">
+          <h2 class="title" style="font-weight:bold; color: #000;">Dolls & Play Sets</h2>
+          <p class="description" style="font-weight:bold; color: #000;">Dolls & Play Sets encourage imaginative play and storytelling. They help children develop social skills and empathy as they care for their dolls and create scenarios. �🧸</p>
+          <button href="#">Read More</button>
+        </div>
+      </li>
+      <li class="item" style="background-image: url('carousel/building.png')">
+        <div class="content">
+          <h2 class="title" style="font-weight:bold; color: #000;">Educational Toys</h2>
+          <p class="description" style="font-weight:bold; color: #000;">Educational Toys help kids learn and develop essential skills through play. They include puzzles, games, and STEM kits that promote critical thinking and creativity. 📚</p>
+          <button href="#">Read More</button>
+        </div>
+      </li>
+    </ul>
+
+    <nav class="nav">
+      <ion-icon class="btn prev" name="arrow-back-outline"></ion-icon>
+      <ion-icon class="btn next" name="arrow-forward-outline"></ion-icon>
+    </nav>
+  </main>
+</section>
+
+<!-- Ionicons -->
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <!-- ================= CATEGORY SECTION ================= -->
+  <h2 class="toy-content text-center mb-4 fw-bold">C A T E G O R I E S</h2>
+
+<div class="slider-wrapper">
+  <button class="nav-btn prev" onclick="slideLeft()">❮</button>
+<!-- Card slider 1-->
+  <div class="card-slider" id="slider">
+    <div class="card">
+      <img src="product/teddy bears.jpg" alt="Soft Toy">
+      <div class="card-content">
+        <h4>Soft Toys</h4>
+        <p>Soft toys are soft, cuddly plush items made for comfort, play, and gifting.
+          They are safe, cozy, and loved by all ages. 🧸</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="product/toy car.jpg" alt="vehicle Toy">
+      <div class="card-content">
+        <h4>Vehicle toys</h4>
+        <p>Vehicle toys are toy cars, bikes, trucks, and planes designed for fun and imaginative play. They help develop creativity and motor skills. 🚗
+</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="product/lego set.jpg" alt="Building & Creative Toy">
+      <div class="card-content">
+        <h4>Building & Creative Toys</h4>
+        <p>Building & Creative Toys help kids build, design, and imagine using blocks, bricks, and craft sets. They boost creativity and problem-solving skills. 🧩
+</p>
+      </div>
+    </div>
+
+<div class="card">
+      <img src="pics/(2) Instagram.jpg" alt="action & adventure Toy">
+      <div class="card-content">
+        <h4>Action & Adventure</h4>
+        <p>Action & Adventure toys are designed to inspire imaginative play and storytelling. They often include figures, vehicles, and playsets from popular movies, TV shows, and video games.</p>
+      </div>
+    </div>
+
+    <!-- Card slider 2-->
+
+    <div class="card">
+      <img src="pics/barbie.jpg" alt="Dolls & Play Sets">
+      <div class="card-content">
+        <h4>Dolls & Play Sets</h4>
+        <p>Dolls & Play Sets encourage imaginative play and social interaction. They often include dolls, action figures, and themed playsets, allowing children to create their own stories and scenarios.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="product/puzzle.jpg" alt=" Educational Toys">
+      <div class="card-content">
+        <h4>Educational Toys</h4>
+        <p>Educational toys are designed to stimulate learning and development in children. They often focus on specific skills such as problem-solving, creativity, and critical thinking.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="product/balls and set.jpg" alt="outdoor & sports Toy">
+      <div class="card-content">
+        <h4>Outdoor & Sports Toys</h4>
+        <p>Outdoor & Sports Toys are designed to encourage physical activity and outdoor play. They include items like sports equipment, bicycles, and outdoor games, promoting fitness and teamwork.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="product/paint.jpg" alt="Arts & creativity Toy">
+      <div class="card-content">
+        <h4>Arts & Creativity Toys</h4>
+        <p>Arts & Creativity Toys inspire artistic expression and imaginative play. They include items like art supplies, craft kits, and building sets, allowing children to create and explore their creativity.</p>
+      </div>
+    </div>
+  </div>
+<!-- Card slider 2-->
+  <button class="nav-btn next" onclick="slideRight()">❯</button>
+</div>
+
+  <!-- ================= PRODUCT CARDS SECTION ================= -->
+  <section id="products" class="container my-5">
+  <h2 class="toy-content text-center mb-4 fw-bold">POPULAR PRODUCTS</h2>
+  <div class="row g-4" id="productContainer"></div>
+
+
+    <div class="row g-4">
+
+    <div class="col-md-3">
+  <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="./pics/cars.jpg" alt="">
+        <h5 class="style">HOT WHEELS</h5>
+      </div>
+
+      <div class="flip-back">
+        <p>Hot Wheels are die-cast toy cars made by Mattel, first introduced in 1968. They’re known for their bright designs, detailed mini-car models, and collectible appeal. Over decades, Hot Wheels has become one of the most popular toy car lines worldwide, enjoyed by kids and adult collectors alike.</p>
+        <p class="style">$25 USD</p>
+        <a class="btn-grad" href="#">Buy Now</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+  <div class="col-md-3">
+  <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="./pics/ferrari.avif" alt="">
+        <h5 class="style">F E R R A R I</h5>
+      </div>
+
+      <div class="flip-back">
+        <p>These are highly regarded for their precision and durability. Often fabricated with metal, they frequently feature moving components, such as wheels and doors, as well as detailed interiors and exteriors. Renowned brands that produce Ferrari toys include Hot Wheels, Maisto, and Bburago.</p>
+        <p class="style">$25 USD</p>
+        <a class="btn-grad" href="#">Buy Now</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+          <div class="col-md-3">
+  <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="./pics/lububu.jpg" alt="">
+        <h5 class="style">L A B U B U</h5>
+      </div>
+
+      <div class="flip-back">
+        <p>Labubu dolls come with Identity Cards in every blind box to verify authenticity and character. Collectors display these cards like art in binders or phone cases, and rare holographic Topps cards with artist signatures can be as valuable as the dolls themselves.</p>
+        <p class="style">$140 USD</p>
+        <a class="btn-grad" href="#">Buy Now</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+          <div class="col-md-3">
+  <div class="flip-card">
+    <div class="flip-inner">
+
+      <div class="flip-front">
+        <img src="./pics/lego city.jpg" alt="">
+        <h5 class="style">LEGO CITY</h5>
+      </div>
+
+      <div class="flip-back">
+        <p>LEGO City toys are a popular theme within the LEGO universe that focuses on urban life and city services. They include a variety of sets that depict everyday city activities, such as police stations, fire brigades, and construction sites.</p>
+        <p class="style">$100 USD</p>
+        <a class="btn-grad" href="#">Buy Now</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+ <footer class="toy-footer">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- BRAND -->
+      <div class="col-lg-4 col-md-6">
+        <h3 class="footer-brand bitcount-grid-double-logo">TOY PLANET</h3>
+        <p class="footer-text">
+          Play More. Smile More. <br>
+          Discover joyful toys that spark imagination, creativity, and fun for every child.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="footer-title">Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="category.html">Categories</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- CATEGORIES -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="footer-title">Top Categories</h5>
+        <ul class="footer-links">
+          <li>Barbie & Dolls</li>
+          <li>Action Figures</li>
+          <li>LEGO Sets</li>
+          <li>Remote Control Toys</li>
+        </ul>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="footer-title">Stay Updated</h5>
+        <p class="footer-text">Subscribe for new toys & offers 🎁</p>
+        <form class="footer-form">
+          <input type="email" placeholder="Your email">
+          <a type="submit">Subscribe</a>
+        </form>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+      <p>© 2025 TOY PLANET. All Rights Reserved.</p>
+      <div class="footer-social">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">▶️</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- BOOTSTRAP JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- CUSTOM SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
